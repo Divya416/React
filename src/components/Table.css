@@ -1,0 +1,84 @@
+.table-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.table-body {
+  border-collapse: collapse;
+  width: 90%;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  border: 1px solid #999;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  table-layout: fixed;
+}
+
+.table-body th,
+.table-body td {
+  border: 1px solid #999;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.table-body th {
+  font-weight: bold;
+  text-align: center;
+}
+
+.col-label {
+  width: 30%;
+}
+.col-value {
+  width: 12%;
+  text-align: right;
+}
+.col-input {
+  width: 15%;
+  text-align: center;
+}
+.col-btn {
+  width: 13%;
+  text-align: center;
+}
+.col-variance {
+  width: 10%;
+  text-align: right;
+}
+
+.table-body input {
+  width: 80%;
+  padding: 5px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  text-align: right;
+}
+
+.table-body button {
+  padding: 5px 8px;
+  border: none;
+  border-radius: 4px;
+  background-color: #2b7cff;
+  width: -webkit-fill-available;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.table-body button:hover {
+  background-color: #1a5fd1;
+}
+
+.grand-total {
+  font-weight: bold;
+  background-color: #e9f3ff;
+}
+
+.table-body button:disabled {
+  background-color: #ccc;
+  color: #666;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
